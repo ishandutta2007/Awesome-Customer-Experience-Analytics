@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Fusion CX Analytics](https://oracle.com)**  
-
-  Pre-built cloud analytics application unifying marketing, sales, service, and ERP customer journey data with AI-driven churn and sentiment insights.
-
-
-
-- **[Qualtrics XM (Experience Management)](https://qualtrics.com)**  
-
-  Enterprise Voice-of-Customer (VoC) and experience management platform capturing omnichannel NPS/CSAT feedback, text sentiment analytics, and digital friction signals.
-
-
-
-- **[Medallia](https://medallia.com)**  
-
-  Enterprise customer and employee experience platform analyzing real-time survey responses, speech/text interactions, and digital session behaviors at scale.
-
-
-
-- **[Amplitude](https://amplitude.com)**  
-
-  Digital analytics platform uniting behavioral event funnels, retention cohorts, session replay, feature experimentation, and warehouse-native customer journey intelligence.
-
-
-
-- **[Mixpanel](https://mixpanel.com)**  
-
-  Self-serve product and customer journey analytics platform offering interactive funnel conversion, flow analysis, user segmentation, and session replay.
-
-
-
-- **[FullStory](https://fullstory.com)**  
-
-  Behavioral data and digital experience intelligence platform combining pixel-accurate session replay, rage-click/dead-click frustration alerts, and funnel analytics.
-
-
-
-- **[Contentsquare (including Heap & Hotjar)](https://contentsquare.com)**  
-
-  Digital experience analytics suite uniting zone-based click/scroll heatmaps, auto-captured behavioral events (Heap), journey mapping, and VoC feedback.
-
-
-
-- **[Adobe Analytics (Customer Journey Analytics)](https://adobe.com)**  
-
-  Enterprise cross-channel customer journey analytics platform stitching web, mobile, call-center, and offline interactions into unified attribution and cohort models.
-
-
-
-- **[Gainsight CS & PX](https://gainsight.com)**  
-
-  Customer success and product experience platform combining customer health scoring, in-app product analytics, adoption guides, and renewal risk forecasting.
-
-
-
-- **[Pendo](https://pendo.io)**  
-
-  Product experience and digital adoption platform pairing retroactive behavioral analytics with targeted in-app onboarding guides and NPS polls.
+| Platform | Description | Company Size (Valuation / Revenue) | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Fusion CX Analytics](https://oracle.com)** | Pre-built cloud analytics application unifying marketing, sales, service, and ERP customer journey data with AI-driven churn and sentiment insights. | ~$290B+ market cap; $67.4B FY26 revenue | Enterprise quote-based (OCPU / user licensing) | 10-day AI & Analytics Innovation Sprint (for existing Oracle Fusion Cloud customers: up to 10 AI metrics for 10 users) |
+| **[Adobe Analytics (Customer Journey Analytics)](https://adobe.com)** | Enterprise cross-channel customer journey analytics platform stitching web, mobile, call-center, and offline interactions into unified attribution and cohort models. | ~$85B market cap; $26.6B FY26 revenue | Starts ~$50,000/yr (Select tier, server-call based) | No self-serve free tier or trial; custom sales demo only |
+| **[Qualtrics XM (Experience Management)](https://qualtrics.com)** | Enterprise Voice-of-Customer (VoC) and experience management platform capturing omnichannel NPS/CSAT feedback, text sentiment analytics, and digital friction signals. | $12.5B (2023 PE buyout); ~$1.5B+ revenue | Self-serve Strategic Research starts at $420/mo ($5,040/yr billed annually); Enterprise CX quote-based | Free forever: 500 total responses, 3 active surveys, 30 questions/survey, 1 user; 30-day free trial of Strategic Research |
+| **[Medallia](https://medallia.com)** | Enterprise customer and employee experience platform analyzing real-time survey responses, speech/text interactions, and digital session behaviors at scale. | $6.4B (2021 PE buyout) | Starts ~$15,000–$20,000/yr (entry SMB, Experience Data Records-based) | No self-serve free tier or trial; sales-led custom demo only |
+| **[Contentsquare (including Heap & Hotjar)](https://contentsquare.com)** | Digital experience analytics suite uniting zone-based click/scroll heatmaps, auto-captured behavioral events (Heap), journey mapping, and VoC feedback. | $5.6B valuation; ~$350M+ ARR | Growth plan starts at $39–$49/mo | Free forever: 200,000 monthly sessions (10,000 replays), unlimited users; 15-day free trial of Growth plan |
+| **[Amplitude](https://amplitude.com)** | Digital analytics platform uniting behavioral event funnels, retention cohorts, session replay, feature experimentation, and warehouse-native customer journey intelligence. | ~$2.4B–$2.5B market cap; $431M ARR | Plus plan starts at $0 (scales with usage above 2M events/mo) | Free forever: 2M events/mo, 10,000 session replays/mo, unlimited seats |
+| **[Pendo](https://pendo.io)** | Product experience and digital adoption platform pairing retroactive behavioral analytics with targeted in-app onboarding guides and NPS polls. | $1B–$2.6B valuation; $200M+ ARR | Entry paid contracts start ~$9,000–$15,000/yr (MAU-based) | Free forever: 500 MAUs, 12-month data retention, Pendo-branded guides/NPS |
+| **[FullStory](https://fullstory.com)** | Behavioral data and digital experience intelligence platform combining pixel-accurate session replay, rage-click/dead-click frustration alerts, and funnel analytics. | $1.8B valuation; ~$95M–$100M+ revenue | Business/Advanced/Enterprise quote-based | Free forever: 30,000 monthly sessions, 10 users, 5,000 server-side events/mo, 12-month retention; 14-day trial (5,000 sessions) |
+| **[Gainsight CS & PX](https://gainsight.com)** | Customer success and product experience platform combining customer health scoring, in-app product analytics, adoption guides, and renewal risk forecasting. | $1.1B valuation (Vista Equity Partners) | Custom annual contracts (MAU / portfolio-based) | Gainsight CS: no self-serve trial; Gainsight PX: limited freemium/starter tier (<100–500 MAUs) |
+| **[Mixpanel](https://mixpanel.com)** | Self-serve product and customer journey analytics platform offering interactive funnel conversion, flow analysis, user segmentation, and session replay. | $1.05B valuation; ~$210M ARR | Growth plan starts at $0 base (scales with usage above 1M events/mo) | Free forever: 1M events/mo, 10,000 session replays/mo, unlimited seats, 1,000 MEUs |
 
 
 
