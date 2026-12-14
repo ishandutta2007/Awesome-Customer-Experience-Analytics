@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Customer-Experience-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Customer-Experience-Analytics?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Customer-Experience-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Customer-Experience-Analytics?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Customer-Experience-Analytics/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -58,69 +58,69 @@ The global **Customer Experience (CX) Analytics** market is valued at approximat
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending) — ideal for product managers, UX researchers, growth engineers, and data teams building sovereign CX analytics stacks.*
+*Sorted by GitHub_Stars (descending) — ideal for product managers, UX researchers, growth engineers, and data teams building sovereign CX analytics stacks.*
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-ready open-source BI workspace widely used alongside ClickHouse/Snowflake to build custom Customer Health Scores, LTV cohorts, and churn dashboards.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Ultra-fast open-source columnar OLAP database serving as the analytical backbone behind modern high-volume event funnels and session replay platforms.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Self-service open-source BI and analytics platform enabling teams to explore customer behavior, retention cohorts, and revenue metrics without SQL expertise.
 
-- **[PostHog](https://github.com/PostHog/posthog)** [![GitHub Stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers)  
+- **[PostHog](https://github.com/PostHog/posthog)** [![GitHub_Stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers)  
   All-in-one open-source product and CX analytics platform combining event funnels, retention cohorts, DOM session replay, heatmaps, feature flags, A/B testing, and user surveys.
 
-- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub_Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
   Open-source omnichannel customer engagement and support platform with built-in CSAT surveys and conversational analytics.
 
-- **[Umami](https://github.com/umami-software/umami)** [![GitHub Stars](https://img.shields.io/github/stars/umami-software/umami?style=social&color=white)](https://github.com/umami-software/umami/stargazers)  
+- **[Umami](https://github.com/umami-software/umami)** [![GitHub_Stars](https://img.shields.io/github/stars/umami-software/umami?style=social&color=white)](https://github.com/umami-software/umami/stargazers)  
   Simple, fast, privacy-focused open-source web analytics alternative to Google Analytics with custom event tracking and real-time funnels.
 
-- **[Plausible Analytics](https://github.com/plausible/analytics)** [![GitHub Stars](https://img.shields.io/github/stars/plausible/analytics?style=social&color=white)](https://github.com/plausible/analytics/stargazers)  
+- **[Plausible Analytics](https://github.com/plausible/analytics)** [![GitHub_Stars](https://img.shields.io/github/stars/plausible/analytics?style=social&color=white)](https://github.com/plausible/analytics/stargazers)  
   Lightweight, cookie-less, privacy-first open-source web analytics platform offering clean conversion goals, funnels, and campaign attribution.
 
-- **[Matomo](https://github.com/matomo-org/matomo)** [![GitHub Stars](https://img.shields.io/github/stars/matomo-org/matomo?style=social&color=white)](https://github.com/matomo-org/matomo/stargazers)  
+- **[Matomo](https://github.com/matomo-org/matomo)** [![GitHub_Stars](https://img.shields.io/github/stars/matomo-org/matomo?style=social&color=white)](https://github.com/matomo-org/matomo/stargazers)  
   Leading open-source Google Analytics and Adobe Analytics alternative offering full data ownership, conversion funnels, goal attribution, heatmaps, and session recording.
 
-- **[rrweb](https://github.com/rrweb-io/rrweb)** [![GitHub Stars](https://img.shields.io/github/stars/rrweb-io/rrweb?style=social&color=white)](https://github.com/rrweb-io/rrweb/stargazers)  
+- **[rrweb](https://github.com/rrweb-io/rrweb)** [![GitHub_Stars](https://img.shields.io/github/stars/rrweb-io/rrweb?style=social&color=white)](https://github.com/rrweb-io/rrweb/stargazers)  
   Open-source DOM recording and session replay engine powering many modern digital experience analytics and debugging tools.
 
-- **[dbt (Data Build Tool)](https://github.com/dbt-labs/dbt-core)** [![GitHub Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt (Data Build Tool)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   SQL-first transformation framework for modeling multi-touch attribution, customer health scores, and unified Customer 360 tables in your data warehouse.
 
-- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Open-source Voice-of-Customer (VoC) and experience management platform for targeted in-app NPS, CSAT, and product-market fit micro-surveys.
 
-- **[OpenReplay](https://github.com/openreplay/openreplay)** [![GitHub Stars](https://img.shields.io/github/stars/openreplay/openreplay?style=social&color=white)](https://github.com/openreplay/openreplay/stargazers)  
+- **[OpenReplay](https://github.com/openreplay/openreplay)** [![GitHub_Stars](https://img.shields.io/github/stars/openreplay/openreplay?style=social&color=white)](https://github.com/openreplay/openreplay/stargazers)  
   Self-hosted developer-first session replay and digital experience platform capturing DOM playback, network payloads, console errors, and user frustration signals.
 
-- **[Highlight.io](https://github.com/highlight/highlight)** [![GitHub Stars](https://img.shields.io/github/stars/highlight/highlight?style=social&color=white)](https://github.com/highlight/highlight/stargazers)  
+- **[Highlight.io](https://github.com/highlight/highlight)** [![GitHub_Stars](https://img.shields.io/github/stars/highlight/highlight?style=social&color=white)](https://github.com/highlight/highlight/stargazers)  
   Open-source full-stack monitoring platform combining pixel-accurate session replay, error monitoring, logging, and distributed tracing.
 
-- **[GrowthBook](https://github.com/growthbook/growthbook)** [![GitHub Stars](https://img.shields.io/github/stars/growthbook/growthbook?style=social&color=white)](https://github.com/growthbook/growthbook/stargazers)  
+- **[GrowthBook](https://github.com/growthbook/growthbook)** [![GitHub_Stars](https://img.shields.io/github/stars/growthbook/growthbook?style=social&color=white)](https://github.com/growthbook/growthbook/stargazers)  
   Open-source warehouse-native A/B experimentation and feature flagging platform tied directly to customer conversion metrics.
 
-- **[Snowplow](https://github.com/snowplow/snowplow)** [![GitHub Stars](https://img.shields.io/github/stars/snowplow/snowplow?style=social&color=white)](https://github.com/snowplow/snowplow/stargazers)  
+- **[Snowplow](https://github.com/snowplow/snowplow)** [![GitHub_Stars](https://img.shields.io/github/stars/snowplow/snowplow?style=social&color=white)](https://github.com/snowplow/snowplow/stargazers)  
   Enterprise-grade open-source behavioral data platform for collecting rich, validated first-party customer event streams into your warehouse or lakehouse.
 
-- **[Zammad](https://github.com/zammad/zammad)** [![GitHub Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+- **[Zammad](https://github.com/zammad/zammad)** [![GitHub_Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
   Open-source helpdesk and customer support ticketing system for tracking omnichannel customer friction and resolution metrics.
 
-- **[Ackee](https://github.com/electerious/Ackee)** [![GitHub Stars](https://img.shields.io/github/stars/electerious/Ackee?style=social&color=white)](https://github.com/electerious/Ackee/stargazers)  
+- **[Ackee](https://github.com/electerious/Ackee)** [![GitHub_Stars](https://img.shields.io/github/stars/electerious/Ackee?style=social&color=white)](https://github.com/electerious/Ackee/stargazers)  
   Self-hosted, Node.js-based analytics tool for those who care about privacy, offering clean GraphQL APIs and zero-cookie page/event tracking.
 
-- **[RudderStack](https://github.com/rudderlabs/rudder-server)** [![GitHub Stars](https://img.shields.io/github/stars/rudderlabs/rudder-server?style=social&color=white)](https://github.com/rudderlabs/rudder-server/stargazers)  
+- **[RudderStack](https://github.com/rudderlabs/rudder-server)** [![GitHub_Stars](https://img.shields.io/github/stars/rudderlabs/rudder-server?style=social&color=white)](https://github.com/rudderlabs/rudder-server/stargazers)  
   Open-source warehouse-first Customer Data Platform (CDP) for routing real-time customer events across analytics, CRM, and BI tools.
 
-- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub Stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
+- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub_Stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
   Mature, full-featured open-source enterprise survey platform supporting complex branching logic, multilingual VoC questionnaires, and statistical exports.
 
-- **[Aptabase](https://github.com/aptabase/aptabase)** [![GitHub Stars](https://img.shields.io/github/stars/aptabase/aptabase?style=social&color=white)](https://github.com/aptabase/aptabase/stargazers)  
+- **[Aptabase](https://github.com/aptabase/aptabase)** [![GitHub_Stars](https://img.shields.io/github/stars/aptabase/aptabase?style=social&color=white)](https://github.com/aptabase/aptabase/stargazers)  
   Open-source, privacy-first telemetry and analytics backend engineered specifically for mobile, desktop, and cross-platform applications.
 
-- **[Swetrix](https://github.com/Swetrix/swetrix-api)** [![GitHub Stars](https://img.shields.io/github/stars/Swetrix/swetrix-api?style=social&color=white)](https://github.com/Swetrix/swetrix-api/stargazers)  
+- **[Swetrix](https://github.com/Swetrix/swetrix-api)** [![GitHub_Stars](https://img.shields.io/github/stars/Swetrix/swetrix-api?style=social&color=white)](https://github.com/Swetrix/swetrix-api/stargazers)  
   Privacy-first, cookie-less open-source web and CX analytics platform featuring real-time traffic metrics, user flow funnels, performance monitoring, and custom alerts.
 
 > **💡 Sovereign CX Stack Tip:** Combine **PostHog** or **OpenReplay + Umami** (behavioral funnels & session replay), **Formbricks** (in-app NPS/CSAT & VoC surveys), **Snowplow / RudderStack** (warehouse event pipeline), and **Apache Superset / Metabase** (executive Customer Health & LTV BI) for a complete, self-hosted Customer Experience Analytics stack.
